@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg?v=5" alt="Zer0Dev" width="100%" />
+<img src="./assets/banner.svg?v=6" alt="Zer0Dev" width="100%" />
 
 Construyo apps y herramientas, y aplico IA donde aporta. Colaboro en [TS Community](https://github.com/ts-community).
 
