@@ -1,24 +1,23 @@
-<img src="./assets/zer0-banner.svg" alt="Zer0Dev" width="100%" />
+<a href="https://zer0dev.es"><img src="./assets/zer0dev.svg" alt="Zer0Dev" width="100%" /></a>
 
-Construyo apps y herramientas, y aplico IA donde aporta. Colaboro en [TS Community](https://github.com/ts-community).
+Construyo inteligencia artificial, herramientas de ciberseguridad, bots y CLIs desde el País Vasco. Colaboro en [TS Community](https://github.com/ts-community).
 
-### Stack
+**[zer0dev.es](https://zer0dev.es)** · [X](https://twitter.com/zer0_9999) · [Discord](https://discord.com/users/817515739711406140) · [Email](mailto:zeropersonalmail@gmail.com)
 
-<p>
-<img src="https://img.shields.io/badge/TypeScript-14121b?style=for-the-badge&logo=typescript&logoColor=b49cff" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Rust-14121b?style=for-the-badge&logo=rust&logoColor=b49cff" alt="Rust" />
-<img src="https://img.shields.io/badge/Python-14121b?style=for-the-badge&logo=python&logoColor=b49cff" alt="Python" />
-<img src="https://img.shields.io/badge/React-14121b?style=for-the-badge&logo=react&logoColor=b49cff" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-14121b?style=for-the-badge&logo=nodedotjs&logoColor=b49cff" alt="Node.js" />
-<img src="https://img.shields.io/badge/Cloudflare-14121b?style=for-the-badge&logo=cloudflare&logoColor=b49cff" alt="Cloudflare" />
-<img src="https://img.shields.io/badge/Docker-14121b?style=for-the-badge&logo=docker&logoColor=b49cff" alt="Docker" />
-<img src="https://img.shields.io/badge/Linux-14121b?style=for-the-badge&logo=linux&logoColor=b49cff" alt="Linux" />
-</p>
+### Proyectos
 
-### Contacto
+| Proyecto | Qué hace | Lenguaje |
+|:--|:--|--:|
+| **[BlueChat](https://github.com/zer0devexe/BlueChat)** | Claude Code, Codex y Gemini CLI en tu propio servidor, desde la web y el móvil | JavaScript |
+| **[dotmuse-acp](https://github.com/zer0devexe/dotmuse-acp)** | ChatGPT Dot y Muse como agentes en T3 Code o cualquier cliente ACP | TypeScript |
+| **[RippleFix](https://github.com/zer0devexe/RippleFix)** | Cambias un campo en Pydantic y te dice qué se rompe hasta el frontend. Sin IA, en desarrollo | Rust |
+| **[clipo](https://github.com/zer0devexe/clipo)** | Historial del portapapeles para Linux en Wayland, con texto e imágenes | Rust |
+| **[eco](https://github.com/zer0devexe/eco)** | Busca en los comandos y ventanas que usaste hace semanas. Todo en local, sin red | Python |
+| **[Snipr](https://github.com/zer0devexe/Snipr)** | Vigila Wallapop y te avisa cuando algo sale muy por debajo de su precio | Kotlin |
 
-<p>
-<a href="https://twitter.com/zer0_9999"><img src="https://img.shields.io/badge/X-14121b?style=for-the-badge&logo=x&logoColor=b49cff" alt="X" /></a>
-<a href="https://discord.com/users/817515739711406140"><img src="https://img.shields.io/badge/Discord-14121b?style=for-the-badge&logo=discord&logoColor=b49cff" alt="Discord" /></a>
-<a href="mailto:zeropersonalmail@gmail.com"><img src="https://img.shields.io/badge/Email-14121b?style=for-the-badge&logo=gmail&logoColor=b49cff" alt="Email" /></a>
-</p>
+### Con qué trabajo
+
+**Backend y datos** · Python, FastAPI, Flask, Node.js, Java, Airflow, Spark, Kafka<br>
+**Frontend** · TypeScript, React, Astro, Next.js, Tailwind<br>
+**Bases de datos** · PostgreSQL, MongoDB, Redis, SQLite<br>
+**Infra y seguridad** · Linux, Docker, PM2, Wazuh
